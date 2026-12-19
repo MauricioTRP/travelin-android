@@ -12,9 +12,9 @@ This repository was developed as part of a **SoftServe Project Lab**. The lab wa
 
 - **Mauricio Fuentes** ([MauricioTRP](https://github.com/MauricioTRP)) — *Technical Mentor*  
   Led the project lab as technical mentor, guiding the team through Android architecture, implementation practices, and delivery.
-- **Andrés Pelaez** ((andrespelaezp)[https://github.com/andrespelaezp]) — *Project Expert*  
+- **Andrés Pelaez** ([andrespelaezp](https://github.com/andrespelaezp)) — *Project Expert*  
   Collaborated in defining what to teach and the technical focus areas to fit the SoftServe "Expedia" project.
-- **Luis Jaramillo** ((luis-jaramillo-dev)[https://github.com/luis-jaramillo-dev]) — *Project Expert*  
+- **Luis Jaramillo** ([luis-jaramillo-dev](https://github.com/luis-jaramillo-dev)) — *Project Expert*  
   Collaborated in defining what to teach and the technical focus areas to fit the SoftServe "Expedia" project.
 
 ## Features
